@@ -1,0 +1,2 @@
+# verus-typescript-primitives is a git dependency with git subdependencies (blake2b).
+blockExoticSubdeps: false

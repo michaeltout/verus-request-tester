@@ -1,0 +1,23 @@
+{
+  "name": "verus-request-tester",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local web app that builds, signs and checks every Verus deeplink and generic request type supported by Verus Desktop, using a local testnet daemon.",
+  "license": "MIT",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "check": "node scripts/selftest.js"
+  },
+  "dependencies": {
+    "@noble/curves": "1.9.7",
+    "bip39": "3.1.0",
+    "bn.js": "5.2.3",
+    "qrcode": "1.5.4",
+    "verus-typescript-primitives": "github:VerusCoin/verus-typescript-primitives#4e086099d9f0ee91e198c890a06b6caff046052e"
+  }
+}
